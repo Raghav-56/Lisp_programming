@@ -1,0 +1,83 @@
+(base) D:\Programming\Lisp_programming [main ≡ +4 ~1 -0 !]> sbcl
+This is SBCL 2.5.8, an implementation of ANSI Common Lisp.
+More information about SBCL is available at <http://www.sbcl.org/>.
+
+SBCL is free software, provided as is, with absolutely no warranty.
+It is mostly in the public domain; some portions are provided under
+BSD-style licenses.  See the CREDITS and COPYING files in the
+distribution for more information.
+
+* 'Hello 
+HELLO
+* Hello
+
+debugger invoked on a UNBOUND-VARIABLE @100068AC60 in thread
+#<THREAD tid=29144 "main thread" RUNNING {1103FC0143}>:
+  The variable HELLO is unbound.
+
+
+* (+ (* 3 7) (* 23 43))
+1010
+
+
+* (+) 
+0
+* (-)
+
+debugger invoked on a SB-INT:SIMPLE-PROGRAM-ERROR @10000119D2 in thread
+#<THREAD tid=29144 "main thread" RUNNING {1103FC0143}>:
+  invalid number of arguments: 0
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [REPLACE-FUNCTION] Call a different function with the same arguments
+  1: [CALL-FORM       ] Call a different form
+  2: [ABORT           ] Exit debugger, returning to top level.
+
+(-) [external]
+0] 2
+
+* (/)
+
+debugger invoked on a SB-INT:SIMPLE-PROGRAM-ERROR @1000020D40 in thread
+#<THREAD tid=29144 "main thread" RUNNING {1103FC0143}>:
+  invalid number of arguments: 0
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [REPLACE-FUNCTION] Call a different function with the same arguments
+  1: [CALL-FORM       ] Call a different form
+  2: [ABORT           ] Exit debugger, returning to top level.
+
+(/) [external]
+0] 2
+
+*
+
+* #'+
+#<FUNCTION +>
+
+* (elt "Hello" 2) 
+#\l
+
+* (first '(Hello)) 
+HELLO
+* (first '(H e l l o)) 
+H
+
+* (last '(H e l l o))  
+(O)
+* (first(last '(H e l l o))) 
+O
+
+* (list 'now 'here)
+(NOW HERE)
+* (concatenate 'string (symbol-name 'now) (symbol-name 'here)) 
+"NOWHERE"
+
+* (concatenate 'string "now" "here")                           
+"nowhere"
+* (list "now" "here")
+("now" "here")
